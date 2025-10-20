@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume and Priyadharshini Mobiles</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #222;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    .navbar h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .navbar ul li {
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #ff9800;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* Shop */
+    .shop-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 12px 0;
+    }
+
+    .buy-btn, .details-btn {
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      margin: 5px;
+    }
+
+    .buy-btn {
+      background: #ff9800;
+      color: white;
+    }
+
+    .buy-btn:hover {
+      background: #e68900;
+    }
+
+    .details-btn {
+      background: #2196f3;
+      color: white;
+    }
+
+    .details-btn:hover {
+      background: #1976d2;
+    }
+
+    /* Resume */
+    .resume {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      max-width: 800px;
+      margin: auto;
+      text-align: left;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      line-height: 1.6;
+    }
+
+    .resume h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .resume h3 {
+      color: #ff9800;
+      margin-top: 20px;
+    }
+
+    .resume p, .resume li {
+      margin: 6px 0;
+    }
+
+    .resume ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1>Resume and Priyadharshini Mobiles</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#shop">Shop</a></li>
+    </ul>
+  </div>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Welcome to Priyadharshini Mobiles</h2>
+    <p>Your trusted shop for the latest smartphones.</p>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <div class="resume">
+      <h2>Resume - Ranjula M</h2>
+      <p><b>Phone:</b> +91 9363507049</p>
+      <p><b>Email:</b> <a href="mailto:ranjulamurugan@gmail.com">ranjulamurugan@gmail.com</a></p>
+
+      <h3>Career Objective</h3>
+      <p>To obtain a challenging role in Electronics and Communication Engineering that will allow me to apply my academic knowledge, problem-solving abilities, and project management skills while contributing to the organization’s success in technology-driven projects.</p>
+
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>Python Basics</li>
+        <li>MS Office</li>
+        <li>MATLAB</li>
+      </ul>
+
+      <h3>Academic Qualification</h3>
+      <p><b>B.E - Electronics & Communication Engineering (2022–2026)</b><br>
+      AKT Memorial College of Engineering and Technology, Kallakurichi<br>CGPA: 8.31</p>
+      <p><b>XII (2022):</b> Government Girls Hr Sec School, Murarbadhu — 65.7%</p>
+      <p><b>X (2019):</b> Government Hr Sec School, Murarbadhu — 66.8%</p>
+
+      <h3>Internship & Workshop</h3>
+      <ul>
+        <li>Internship in Web Development using HTML, CSS, and JavaScript at ApexPlanet</li>
+        <li>Attended Workshop on “PLC (Programming Logic Circuits)” at Technoheal, Chennai</li>
+      </ul>
+
+      <h3>Area of Interest</h3>
+      <ul>
+        <li>Embedded Systems & IoT</li>
+        <li>Digital Circuits</li>
+        <li>Web Development</li>
+        <li>Electronic Devices and Circuits</li>
+      </ul>
+
+      <h3>Projects</h3>
+      <ul>
+        <li>Comprehensive Smoke Detection System for Gas Processing Facilities</li>
+        <li>Arduino Based LPG Leakage Detector with SMS Indication Using GSM Modem</li>
+      </ul>
+
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Communication</li>
+        <li>Self-motivation</li>
+        <li>Problem Solving</li>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Adaptability</li>
+      </ul>
+
+      <h3>Extracurricular Activities</h3>
+      <ul>
+        <li>NSS Volunteer</li>
+      </ul>
+
+      <h3>Personal Details</h3>
+      <p><b>Father’s Name:</b> Murugan<br>
+      <b>Gender:</b> Female<br>
+      <b>Date of Birth:</b> 06 May 2005<br>
+      <b>Languages Known:</b> English & Tamil<br>
+      <b>Address:</b> 172/112 West Street, Thirukanangur Village, Alathur (PO), Sankarapuram (TK), Kallakurichi (Dist) – 606208</p>
+
+      <h3>Declaration</h3>
+      <p>I hereby declare that the information furnished above is true to the best of my knowledge.</p>
+
+      <p style="text-align:right; font-weight:bold;">M. Ranjula</p>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop">
+    <h2>Priyadharshini Mobiles</h2>
+    <div class="shop-container">
+
+      <div class="card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-13-pro-plus-1.jpg" alt="Redmi Note 13 Pro+">
+        <h3>Redmi Note 13 Pro+</h3>
+        <button class="buy-btn" onclick="buyNow('Redmi Note 13 Pro+')">Buy Now</button>
+        <button class="details-btn" onclick="viewDetails('Redmi Note 13 Pro+')">View Details</button>
+      </div>
+
+      <div class="card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-11-1.jpg" alt="OnePlus">
+        <h3>OnePlus</h3>
+        <button class="buy-btn" onclick="buyNow('OnePlus')">Buy Now</button>
+        <button class="details-btn" onclick="viewDetails('OnePlus')">View Details</button>
+      </div>
+
+      <div class="card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s23-ultra-5g-1.jpg" alt="Samsung Galaxy S23 Ultra">
+        <h3>Samsung Galaxy S23 Ultra</h3>
+        <button class="buy-btn" onclick="buyNow('Samsung Galaxy S23 Ultra')">Buy Now</button>
+        <button class="details-btn" onclick="viewDetails('Samsung Galaxy S23 Ultra')">View Details</button>
+      </div>
+
+      <div class="card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-1.jpg" alt="iPhone 14 Pro">
+        <h3>iPhone 14 Pro</h3>
+        <button class="buy-btn" onclick="buyNow('iPhone 14 Pro')">Buy Now</button>
+        <button class="details-btn" onclick="viewDetails('iPhone 14 Pro')">View Details</button>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    function buyNow(product) {
+      alert("Thank you for choosing " + product + "! Our team will contact you soon.");
+    }
+
+    function viewDetails(product) {
+      alert("Showing more details about " + product + "...");
+    }
+  </script>
+
+</body>
+</html>
